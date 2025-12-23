@@ -1,0 +1,56 @@
+{
+  "name": "n8n-nodes-n8nbuilder",
+  "version": "0.1.0",
+  "description": "n8n community node for n8nBuilder.dev API - Generate n8n workflows using natural language with AI",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "workflow",
+    "ai",
+    "automation",
+    "n8nbuilder",
+    "workflow-generation"
+  ],
+  "license": "MIT",
+  "homepage": "https://n8nbuilder.dev",
+  "author": {
+    "name": "n8nBuilder",
+    "email": "hey@n8nbuilder.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mbakgun/n8n-nodes-n8nbuilder.git"
+  },
+  "engines": {
+    "node": ">=22.0"
+  },
+  "main": "dist/nodes/N8nBuilder/N8nBuilder.node.js",
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "n8n-node build --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/N8nBuilderApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/N8nBuilder/N8nBuilder.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^0.1.0",
+    "n8n-workflow": "*"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
+
