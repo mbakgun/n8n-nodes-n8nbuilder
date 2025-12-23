@@ -107,15 +107,16 @@ export class N8nBuilder implements INodeType {
 				}
 			} catch (error) {
 				if (this.continueOnFail()) {
+					const errorMessage = error instanceof Error ? error.message : String(error);
 					returnData.push({
 						json: {
-							error: error.message,
+							error: errorMessage,
 						},
 						pairedItem: { item: i },
 					});
 					continue;
 				}
-				throw new NodeApiError(this.getNode(), error, { itemIndex: i });
+				throw new NodeApiError(this.getNode(), { message: error instanceof Error ? error.message : String(error) }, { itemIndex: i });
 			}
 		}
 

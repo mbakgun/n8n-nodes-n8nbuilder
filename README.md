@@ -67,6 +67,16 @@ The node returns the complete n8n workflow JSON that can be imported into n8n.
 3. Enter a natural language description of the workflow you want to generate
 4. Execute the node to receive the generated workflow JSON
 
+### Screenshots
+
+**Workflow Example:**
+
+![Workflow Example](assets/workflow-example.png)
+
+**Node Parameters:**
+
+![Node Parameters](assets/node-parameters.png)
+
 ### Sample Workflow
 
 ```json

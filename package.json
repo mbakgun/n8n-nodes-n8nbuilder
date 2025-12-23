@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-n8nbuilder",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n community node for n8nBuilder.dev API - Generate n8n workflows using natural language with AI",
   "keywords": [
     "n8n-community-node-package",
